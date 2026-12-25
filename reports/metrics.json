@@ -1,0 +1,14 @@
+{
+  "model": "XGBoost",
+  "cv_roc_auc": {
+    "Logistic Regression": 0.845,
+    "Random Forest": 0.839,
+    "XGBoost": 0.845
+  },
+  "test": {
+    "precision": 0.56,
+    "recall": 0.698,
+    "f1": 0.621,
+    "roc_auc": 0.843
+  }
+}
