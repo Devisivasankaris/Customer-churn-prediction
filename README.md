@@ -38,3 +38,6 @@ The exploration is in `notebooks/exploration.ipynb`.
 - SMOTE balances the training data, so app scores are not calibrated probabilities.
 - The 0.5 cut-off is a default. A real team would set it from the cost of a retention offer.
 - This is one static sample, with no time-based validation.
+
+
+Thankyou
